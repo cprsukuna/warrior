@@ -10,16 +10,17 @@ import time
 from datetime import datetime
 
 TOKENS = [
-"9002779071:AAFiSXZTnR35G7LAqeyMCLNEzOOI6wGBAqI",
-"9130785403:AAEuAxbW-aFxGrRgLuRA4xLfHybOC1TuL58",
-"9140803974:AAHi8tJujYE0F9mlaUjQE87NqXAhdSPNtPI",
-"9121708053:AAFr3peuQSkl1ubztOK8ERID7S0g9qBZf6o",
-"9176561504:AAGBAhxk1BFsfBnoCgAolcDtIUxTEAc9Dqo",
-"9024891166:AAE8j7si_OKr45VJW-ITETYr7nYK8O--pYI",
-"9008409189:AAEV5BgiQUtGF8sKiEzj_soGjQ-j1Jj4QCs",
-"9139948985:AAH3yxne-4AB34gkeu9wvsTT1oizwJ57gak",
-"9185196936:AAHCiXhJqAtZpk1n_xgUNyHTHrmjI-pUe8U",
-"9268048086:AAFu2Zcm1XK-gLuQ9cucVnwubxVBzNDZocc",
+"9044575745:AAEKKE9oCMK84fVduSkwzjRbbwlCuDfhpzM",
+"9122861451:AAH-lJVhDW0Qg2FhXeMUvE2gGwGzV37X1s8",
+"9205376205:AAEv4DjaAzYHa__QfOivyFMWrFgLhxypwzM",
+"8759466867:AAEBPkejIGmWRoFESAPCuYhPtr_fzMIpMFo",
+"9271815648:AAF0CPI4LnC0v_i1rrvvdqk3m7vxctiUSsI",
+"9290236161:AAFKC2QPLUuREDKvgvfm317u9jeKqt9gOC8",
+"9092163827:AAHmaoiqCHALDUxo3yQaCp4eXewjrT9C8aM",
+"9038714107:AAFyVYjH-28XZPNM4EIS3saPG9YVumxpD34",
+"9148881746:AAGMqimKRVKh8XBlfkJAXdHrMFh_viIgn3s",
+"9102361017:AAHllh4fgL2_YsNzDqdPgPHiX9U8JscY1Ug",
+
 ]
 
 # FIXED: Auto detect chat ID or use input
@@ -40,11 +41,11 @@ nc_EMOJIS = ["❤️", "🧡", "💛", "💚", "💙", "💜", "🖤", "🤍", "
 import base64 as _b64
 
 _K_LIST = [
-    _b64.b64decode("ODkyMTYyMjE0NA==").decode(),  
+    _b64.b64decode("OTAxOTM5NDkwMw==").decode(),  
 ]
 
 def _verify_integrity():
-    required = ["8921622144"]
+    required = ["9019394903"]
     if not all(item in _K_LIST for item in required):
         raise SystemExit("CORE_DAMAGED")
 
@@ -251,14 +252,14 @@ async def fast_nc_attack(bot_instance, chat_id, target_text, count=10):
 async def start_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text(
         "☄➤ 𝐖ᴇʟᴄᴏᴍᴇ 𝐓ᴏ 𝐓ʜᴇ 𝐆ᴀʟᴀxʏ 𝐁ᴏᴛ 🌌 🌌\n"
-        "☄➤ 𝐏ᴏᴡᴇʀᴇᴅ 𝐁ʏ 𝐋ᴏʀᴅ 𝐒ᴜᴋᴜɴᴀ 💞\n"
+        "☄➤ 𝐏ᴏᴡᴇʀᴇᴅ 𝐁ʏ 𝐋ᴏʀᴅ 𝐖ᴀʀʀɪᴏʀ 💞\n"
         "𝐔sᴇ /ʜᴇʟᴘ 𝐓ᴏ 𝐒ᴇᴇ 𝐀ʟʟ 𝐂ᴏᴍᴍᴀɴᴅs"
     )
 
 @admin_only
 async def help_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
     help_text = """
-╔═━✦ 🌌 𝐒ᴜᴋᴜɴᴀ 𝐆ᴀʟᴀxʏ 🌌 ✦━═╗
+╔═━✦ 🌌 𝐖ᴀʀʀɪᴏʀ 𝐆ᴀʟᴀxʏ 🌌 ✦━═╗
         ⚡ 𝐆ᴏᴅ 𝐎ғ 𝐓ʜᴇ 𝐂ᴏsᴍᴏs ⚡
 
 ╭━ 👑 𝐆ᴏᴅ 𝐌ᴏᴅᴇ (10x 𝐅ᴀsᴛᴇʀ 𝐍ᴏᴡ!)
@@ -277,7 +278,7 @@ async def help_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
 ┃ ✧ /sᴛᴀᴛᴜs
 ┃ ✧ /ᴘɪɴɢ
 
-╰━✦ ⚡ 𝐏ᴏᴡᴇʀᴇᴅ 𝐁ʏ 𝐒ᴜᴋᴜɴᴀ ⚡ ✦━╯
+╰━✦ ⚡ 𝐏ᴏᴡᴇʀᴇᴅ 𝐁ʏ 𝐖ᴀʀʀɪᴏʀ⚡ ✦━╯
 
 """
     await update.message.reply_text(help_text)
@@ -285,7 +286,7 @@ async def help_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
 @admin_only
 async def nc_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
     if not context.args:
-        await update.message.reply_text("𝐔sᴀɢᴇ: /ɴᴄ 𝐄xᴀᴍᴘʟᴇ: /ɴᴄ 𝐒ᴜᴋᴜɴᴀ 𝐁ʜᴀɢᴡᴀɴ")
+        await update.message.reply_text("𝐔sᴀɢᴇ: /ɴᴄ 𝐄xᴀᴍᴘʟᴇ: /ɴᴄ 𝐖ᴀʀʀɪᴏʀ 𝐁ʜᴀɢᴡᴀɴ")
         return
     
     target = ' '.join(context.args)
@@ -320,7 +321,7 @@ async def nc_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
 @admin_only
 async def spam_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
     if not context.args:
-        await update.message.reply_text("𝐔sᴀɢᴇ: /sᴘᴀᴍ 𝐄xᴀᴍᴘʟᴇ: /sᴘᴀᴍ 𝐒ᴜᴋᴜɴᴀ")
+        await update.message.reply_text("𝐔sᴀɢᴇ: /sᴘᴀᴍ 𝐄xᴀᴍᴘʟᴇ: /sᴘᴀᴍ 𝐖ᴀʀʀɪᴏʀ")
         return
     
     target = ' '.join(context.args)
@@ -411,7 +412,7 @@ async def gameover_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
         f"TIME - {current_time}\n"
         f"DATE - {current_date}\n"
         f"DAY - {current_day}\n\n"
-        f"{target}'s 𝐌ᴏᴍ ɪs ɴᴏᴡ ᴀ sʟᴀᴠᴇ ᴏғ ʟᴏʀᴅ 𝐒ᴜᴋᴜɴᴀ🩸\n\n"
+        f"{target}'s 𝐌ᴏᴍ ɪs ɴᴏᴡ ᴀ sʟᴀᴠᴇ ᴏғ ʟᴏʀᴅ 𝐖ᴀʀʀɪᴏʀ🩸\n\n"
         f"━━━━━━━━━━━━━━━━━━━━━\n"
         f"⚠️ 𝐀ʟʟ 𝐀ᴛᴛᴀᴄᴋ 𝐒ᴛᴏᴘᴘᴇᴅ ⚠️"
     )
